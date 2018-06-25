@@ -1,6 +1,6 @@
 Welcome to the specification wiki!
 
-### TODO List:
+### Teams TODO List:
 
 -	Remove descriptions using the term “virtual rank”. It seems better to use the term rank within the team, or team rank. If we use “virtual rank”, then I think we have to define this somewhere in the spec.
 -	Add descriptions of library constants
