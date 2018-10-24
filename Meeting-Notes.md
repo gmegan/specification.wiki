@@ -26,3 +26,21 @@
   - Should there be a new API call similar to a barrier but that is only used between team creation events so that implementations without need of barriers in this case can implement it as a no-op?
 
 - In general, these issues seem to be converging. A pdf of the current proposal should begin to circulate next week to get more input and finalize some of these choices.
+
+### 18 October 2018
+
+- There was general approval for the concept of deprecating barrier/barrier_all and not providing any team barrier due to the problem of quieting multiple contexts per team. Barrier is replaced with quiet followed by sync.
+
+- There are instances of the use of "collective" as a noun. This should be replaced with "collective operation", since collective is only an adjective.
+
+- The general point was raised that we are introducing error code conventions. The PRs all state that collective operations return nonzero if SHMEM_TEAM_NULL is passed but behavior is undefined for other cases of invalid team pointers.
+   - Behavior should not be undefined in one case but defined as error in another. This seems arbitrary.
+   - In the rest of the spec, there are a couple of cases of return nonzero for error, but not enough to necessarily say that this is how this should be for all routines.
+   - Returning some newly defined type like shmem_err_t introduces complexity to library writers for no currently justified reason
+   - Consensus: Have an int return type for all new collective routines so errors can be defined later or by implementation. Make behavior undefined for any team argument that would not allow collective op to complete.
+
+- Are teams destroyed in shmem_finalize()?
+   - This is not currently specified anywhere
+   - What happens when a team is destroyed and its contexts still exist?
+   - What happens when all contexts for a team are destroyed? Does this trigger some destruction of the team internally?
+   - Discussion on this point will continue in the next call.
