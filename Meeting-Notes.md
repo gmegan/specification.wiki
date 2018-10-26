@@ -44,3 +44,19 @@
    - What happens when a team is destroyed and its contexts still exist?
    - What happens when all contexts for a team are destroyed? Does this trigger some destruction of the team internally?
    - Discussion on this point will continue in the next call.
+
+### 25 October 2018
+
+- Error codes for collectives
+   - Based on previous discussion, the PRs were updated to include integer return code with undefined behavior. In other words, implementations can do as they wish for return code meanings
+   - The point was raised that having a "zero for success, nonzero for error" would be fairly loose definition but that would guarantee portable error checking and prevent implementation divergence.
+   - Problem: What is success for a collective? Local success means the calling PE could get back zero but other PE could get back nonzero. Global success means if one PE gets back zero they all do.
+   - Example of problem: If the root PE in a broadcast gets back zero does that mean all the other PE got the value?
+   - More community input is needed to resolve this question
+
+- Team destruction
+   - What does team destruction mean? General consensus is that after a PE returns from a call to the team destroy routine, all resources assigned to the team will be free to be re-used.
+   - When a team is created with option for N contexts, it will have enough network resources to create those contexts. When it is destroyed, those resources need to be released. However, private contexts created from a team cannot be destroyed automatically in team destroy routine since they belong to other threads.
+   - When team heaps are added, team destruction will make the heap unavailable, so any items malloc'd on the heap will be lost.
+   - Consensus: It is up to the program to destroy any contexts created from a team before called the routine to destroy the team. In general, it will be up to the program to free any resources dependent on the team before the team is destroyed
+   - Still open question: What is the implementation responsible for doing to alert or throw errors if a team is destroyed and some resources cannot be released?
