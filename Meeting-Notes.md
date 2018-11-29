@@ -60,3 +60,33 @@
    - When team heaps are added, team destruction will make the heap unavailable, so any items malloc'd on the heap will be lost.
    - Consensus: It is up to the program to destroy any contexts created from a team before called the routine to destroy the team. In general, it will be up to the program to free any resources dependent on the team before the team is destroyed
    - Still open question: What is the implementation responsible for doing to alert or throw errors if a team is destroyed and some resources cannot be released?
+
+### 8 November 2018
+
+- Error detection and what the spec can promise
+  - Problem with sentence in collectives intro: "Return value indicating success in a routine cannot guarantee all future actions"
+  - This is very generic. Really all system libraries are like this, so why say it here?
+  - Consensus: Remove this statement
+
+- Network Reliability and Error detection:
+  - The former model for OpenSHMEM provides a reliable network, so there are no error codes or need to deal with problems at the application level. That responsibility is on the system. 
+  - In the current model we are trying to create with team creation, the network may fail to provide some resource or some other thing may go wrong and the application can detect it.
+  - Can we mix these models? What is the right way to do this?
+  - No particular consensus but general attitude is that it is possible to mix these models if this is the way we are going
+
+- Failure modes
+  - Most long running apps will checkpoint
+  - Recoverable errors, e.g. resource allocation failure, will allow an application to keep on running at some reduced level of resources
+  - Unrecoverable errors means something in the library or system will not work right anymore after this, so reboot from a checkpoint
+  - Could be detected with something like `return_code || SHMEM_ERROR_FATAL`
+  - Consensus: Good ideas but too much to add in this proposal.
+
+- SHMEM_DEBUG
+  - Should this environment variable have some effect on error checking or error handling?
+  - The problem is that enabling debugging checks may mask failures. So, if error detection is coupled with debug checks, this creates a problem in trying to diagnose errors.
+  - Consensus: debugging checks and error handling are orthogonal to each other
+
+- Configuration in/out
+  - What good are these configuration out values? If the system passes out some value from a team create, it isn't any kind of promise, so why give it back to the programmer? They will keep trying the config and it keeps failing
+  - Creating teams without collective support becomes a collective operation if I request some global limit on the out value of the config
+  - No final consensus but leaning in the direction of removing the out value of params
