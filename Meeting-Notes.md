@@ -1,5 +1,7 @@
 # WG Meeting Notes
 
+[Teams WG 2018-10-04](Teams-WG-2018-10-04)
+
 ### 4 October 2018
 
 - Nonblocking collective operations should be a separate discussion and PR from other updates, since this is a significant semantic change
