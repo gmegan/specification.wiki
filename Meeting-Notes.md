@@ -1,7 +1,11 @@
 # WG Meeting Notes
 
 [Teams WG 2018-10-04](Teams-WG-2018-10-04)
+
 [Teams WG 2018-10-11](Teams-WG-2018-10-11)
+
 [Teams WG 2018-10-18](Teams-WG-2018-10-18)
+
 [Teams WG 2018-10-25](Teams-WG-2018-10-25)
+
 [Teams WG 2018-11-08](Teams-WG-2018-11-08)
