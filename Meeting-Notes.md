@@ -15,3 +15,5 @@
 [Teams WG 2018-12-13](Teams-WG-2018-12-13)
 
 [Teams WG 2019-1-10](Teams-WG-2019-1-10)
+
+[Teams WG 2019-1-17](Teams-WG-2019-1-17)
