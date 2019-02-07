@@ -12,4 +12,10 @@ The workflow is to work on your issue in this or any other fork of the spec, the
 
 See the issue tracker for current open tasks and discussions.
 
+## Examples codes
 
+Exploratory samples (not all match current API)
+https://gitlab.com/gmegan/openshmem-examples
+
+Cray teams (different API)
+https://github.com/openshmem-org/shmemx-cray-tests
