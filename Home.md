@@ -14,7 +14,7 @@ See the issue tracker for current open tasks and discussions.
 
 ## Presentations
 Summary of API as of Spring 2019
-[shmem_teams_API_Q12019.pptx](https://github.com/gmegan/specification/files/2992713/shmem_teams_API_Q12019.pptx)
+- [shmem_teams_API_Q12019.pptx](https://github.com/gmegan/specification/files/2992713/shmem_teams_API_Q12019.pptx)
 
 ## Examples codes
 
