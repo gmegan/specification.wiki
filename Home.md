@@ -6,6 +6,7 @@ The teams API is being developed into the *teams* branch of this repository. The
 ## Acquire the most current PDF of the Teams draft
 - Navigate to this PR: https://github.com/gmegan/specification/pull/64
 - Go to the most recent comment (bottom comment) to find the most recent PDF.
+- This PR also shows the diff of teams and the OpenSHMEM specification master branch
 
 ## Presentations
 Summary of API as of Spring 2019
