@@ -1,7 +1,7 @@
 This repo is currently devoted to working on a proposal for the OpenSHMEM Teams API specification.
 
 ## Acquire the most current PDF of the Teams draft (2019-08-08)
-[main_spec.pdf](https://github.com/gmegan/specification/files/3483893/main_spec.pdf)
+- [main_spec.pdf](https://github.com/gmegan/specification/files/3483893/main_spec.pdf)
 
 ## The Teams proposal as distributed 2019-07-08 and officially read on 2019-07-22
 - [main_spec.pdf](https://github.com/gmegan/specification/files/3370697/main_spec.pdf)
