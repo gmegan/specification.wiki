@@ -16,6 +16,9 @@ Since the 7-22 reading, there have been a number of fixes to formatting and phra
 
 These changes could be submitted either as a special ballot, or the document could be read from the beginning on 8-22 to make them part of the official teams proposal vote.
 
+A diff of the two versions is here:
+https://github.com/gmegan/specification/pull/148
+
 Document in branch (242 commits ahead of openshmem:master):
 - https://github.com/gmegan/specification/tree/teams-official-20190808
 
