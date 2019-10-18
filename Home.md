@@ -1,10 +1,8 @@
-This repo is currently devoted to working on a proposal for the OpenSHMEM Teams API specification.
+This repo has been devoted to working on a proposal for the OpenSHMEM Teams API specification, which has been accepted.
 
-## Acquire the most current PDF of the Teams draft (2019-08-08)
-- [main_spec.pdf](https://github.com/gmegan/specification/files/3483893/main_spec.pdf)
+The branch teams-updates is intended to be a place to aggregate together smaller updates to the teams specification to be read and voted on in bulk. Other updates may be better as their own PR into the main specification. Feel free to add other branches to this repo as needed.
 
-## The Teams proposal as distributed 2019-07-08 and officially read on 2019-07-22
-- [main_spec.pdf](https://github.com/gmegan/specification/files/3370697/main_spec.pdf)
+In general, this fork can continue to be used to work on the open issues currently here and record other issues related to teams and collectives that may come up in WG calls and email.
 
 ## Presentations
 Summary of API as of Spring 2019
