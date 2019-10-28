@@ -15,7 +15,7 @@ Summary of API as of Spring 2019
 ## External Examples codes
 
 Exploratory samples (not all match current API)
-https://gitlab.com/gmegan/openshmem-examples
+- https://gitlab.com/gmegan/openshmem-examples
 
 Cray teams (different API)
-https://github.com/openshmem-org/shmemx-cray-tests
+- https://github.com/openshmem-org/shmemx-cray-tests
